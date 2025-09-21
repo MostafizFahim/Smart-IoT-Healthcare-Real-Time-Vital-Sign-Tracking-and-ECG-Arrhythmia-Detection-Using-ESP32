@@ -51,6 +51,13 @@ Biomedical sensors integrated with ESP32 for real-time monitoring.
 ![Web Interface](read_me_image/web_interface.png)  
 Mobile-responsive ESP32-hosted dashboard showing real-time vitals and ECG plots.
 
+### 📱 Mobile View
+- Mobile Dashboard – Live vitals and ECG:  
+  ![Mobile View 1](read_me_image/mobile1.jpeg)  
+
+- Mobile Dashboard – Historical records:  
+  ![Mobile View 2](read_me_image/mobile2.jpeg)
+
 ---
 
 ## ✅ Key Features
@@ -90,5 +97,4 @@ Mobile-responsive ESP32-hosted dashboard showing real-time vitals and ECG plots.
 
 ## 📚 References
 See full paper: *Smart IoT Healthcare: Real-Time Vital Sign Tracking and ECG Arrhythmia Detection Using ESP32*.
-
 
